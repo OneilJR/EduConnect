@@ -1,0 +1,110 @@
+.navbar {
+
+    position: fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:22px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(5,10,25,.85);
+
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+    z-index:999;
+
+}
+
+
+.logo {
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+
+.logo span {
+
+    color:#42b8ff;
+
+}
+
+
+.nav-links {
+
+    display:flex;
+
+    gap:40px;
+
+}
+
+
+.nav-links li {
+
+    color:#ddd;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+}
+
+
+.nav-links li:hover {
+
+    color:#42b8ff;
+
+}
+
+
+.nav-btns {
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+.login {
+
+    padding:12px 25px;
+
+    background:transparent;
+
+    border:1px solid #42b8ff;
+
+    border-radius:30px;
+
+    color:white;
+
+}
+
+
+.register {
+
+    padding:12px 25px;
+
+    background:linear-gradient(135deg,#2563eb,#42b8ff);
+
+    border:none;
+
+    border-radius:30px;
+
+    color:white;
+
+}

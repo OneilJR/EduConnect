@@ -1,0 +1,46 @@
+.form-card{
+
+background:rgba(255,255,255,.08);
+
+padding:40px;
+
+border-radius:25px;
+
+max-width:600px;
+
+}
+
+
+.form-card input,
+.form-card textarea{
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:20px;
+
+background:#111827;
+
+border:none;
+
+border-radius:10px;
+
+color:white;
+
+}
+
+
+.form-card button{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:30px;
+
+background:#42b8ff;
+
+color:white;
+
+}

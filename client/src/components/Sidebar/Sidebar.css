@@ -1,0 +1,62 @@
+.sidebar{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+height:100vh;
+
+width:250px;
+
+padding:35px 25px;
+
+background:#050816;
+
+border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+
+.sidebar h2{
+
+color:white;
+
+margin-bottom:50px;
+
+}
+
+
+.sidebar span{
+
+color:#42b8ff;
+
+}
+
+
+.sidebar nav{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+
+.sidebar a{
+
+color:#bbb;
+
+font-size:18px;
+
+}
+
+
+.sidebar a:hover{
+
+color:#42b8ff;
+
+}
